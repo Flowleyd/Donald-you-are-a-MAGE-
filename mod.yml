@@ -1,0 +1,57 @@
+title: Donald YOU'RE A MAGE
+originalAuthor: Flowleyd
+description: Do your freakin' job duck
+
+assets:
+- name: voice\us\battle\al0_donald.win32.scd
+  method: copy
+  source:
+  - name: Donald_al.scd
+- name: voice\us\battle\bb0_donald.win32.scd
+  method: copy
+  source:
+  - name: Donald_bb.scd
+- name: voice\us\battle\ca0_donald.win32.scd
+  method: copy
+  source:
+  - name: Donald_ca.scd
+- name: voice\us\battle\dc0_donald.win32.scd
+  method: copy
+  source:
+  - name: Donald_dc.scd
+- name: voice\us\battle\eh0_donald.win32.scd
+  method: copy
+  source:
+  - name: Donald_eh.scd
+- name: voice\us\battle\hb0_donald.win32.scd
+  method: copy
+  source:
+  - name: Donald_hb.scd
+- name: voice\us\battle\he0_donald.win32.scd
+  method: copy
+  source:
+  - name: Donald_he.scd
+- name: voice\us\battle\lk0_donald.win32.scd
+  method: copy
+  source:
+  - name: Donald_lk.scd
+- name: voice\us\battle\mu0_donald.win32.scd
+  method: copy
+  source:
+  - name: Donald_mu.scd
+- name: voice\us\battle\nm0_donald.win32.scd
+  method: copy
+  source:
+  - name: Donald_nm.scd
+- name: voice\us\battle\tr0_donald.win32.scd
+  method: copy
+  source:
+  - name: Donald_tr.scd
+- name: voice\us\battle\tt0_donald.win32.scd
+  method: copy
+  source:
+  - name: Donald_tt.scd
+- name: voice\us\battle\wi0_donald.win32.scd
+  method: copy
+  source:
+  - name: Donald_wi.scd
